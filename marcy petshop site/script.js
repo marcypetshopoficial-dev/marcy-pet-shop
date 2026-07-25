@@ -1,1 +1,0 @@
-document.getElementById('year').textContent=new Date().getFullYear();const b=document.querySelector('.menu-btn');b.addEventListener('click',()=>document.querySelector('header').classList.toggle('menu-open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('header').classList.remove('menu-open')));
