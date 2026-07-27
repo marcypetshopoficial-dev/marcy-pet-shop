@@ -731,3 +731,24 @@ footer img {
         display: none;
     }
 }
+
+/* Ajustes da Home no celular */
+@media (max-width: 900px) {
+
+    /* Remove os dois blocos de bolinhas apenas no celular */
+    .hero .dots {
+        display: none;
+    }
+
+    /* Centraliza o logo principal da Home */
+    .hero-logo {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Centraliza o conteúdo da parte textual */
+    .hero-copy {
+        text-align: center;
+    }
+}
