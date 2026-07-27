@@ -752,12 +752,9 @@ footer img {
         text-align: center;
     }
 }
-
 @media (max-width: 900px) {
-
     .pets .dog {
-        transform: scale(1.23);
+        scale: 1.3;
         transform-origin: bottom center;
     }
-
 }
