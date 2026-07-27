@@ -758,3 +758,13 @@ footer img {
         transform-origin: bottom center;
     }
 }
+@media (max-width: 900px) {
+
+    .sun {
+        width: 520px;
+        height: 520px;
+        right: -60px;
+        top: 30px;
+    }
+
+}
